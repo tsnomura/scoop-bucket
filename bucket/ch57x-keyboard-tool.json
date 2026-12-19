@@ -1,0 +1,9 @@
+{
+    "version": "1.7.0-tn.1",
+    "description": "Fork of kriomant/ch57x-keyboard-tool: Windows HID (hidapi) and capture command",
+    "homepage": "https://github.com/tsnomura/ch57x-keyboard-tool",
+    "license": "MIT",
+    "url": "https://github.com/tsnomura/ch57x-keyboard-tool/releases/download/v1.7.0-tn.1/ch57x-keyboard-tool-1.7.0-tn.1-windows-x64.zip",
+    "hash": "f1cfd21492e49196bd6cb6cbbbffd44ad5f361e2ef32228551b725d7d9d8f9ee",
+    "bin": "ch57x-keyboard-tool.exe"
+}
