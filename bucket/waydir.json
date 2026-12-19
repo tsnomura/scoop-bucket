@@ -1,0 +1,9 @@
+{
+    "version": "0.23.0-tn.1",
+    "description": "Waydir (from tsnomura/Waydir)",
+    "homepage": "https://github.com/tsnomura/Waydir",
+    "license": "MIT",
+    "url": "https://github.com/tsnomura/Waydir/releases/download/v0.23.0-tn.1/waydir-0.23.0-tn.1-windows.zip",
+    "hash": "e961a1286163d4d4aedf4fb5f0e8d7b11b1cfddca0337b9ffd10833600da143e",
+    "bin": "waydir.exe"
+}
