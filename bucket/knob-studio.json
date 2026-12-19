@@ -1,10 +1,10 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "Key mapping and AutoHotkey knob rules editor for ch57x mini keyboards (Slint)",
     "homepage": "https://github.com/tsnomura/knob-studio",
     "license": "MIT",
-    "url": "https://github.com/tsnomura/knob-studio/releases/download/v0.2.0/knob-studio-0.2.0-windows-x64.zip",
-    "hash": "2caf3cf244c11e586a824a9756731ad32b1eb8aae908ee7438baecfb8b2ee980",
+    "url": "https://github.com/tsnomura/knob-studio/releases/download/v0.2.1/knob-studio-0.2.1-windows-x64.zip",
+    "hash": "5b4bfb94bea99b51800609f18301cfc150dd6b098aa5eb741c2aec243ce482a0",
     "bin": [
         "ahk-http.exe",
         "knob-studio.exe"
