@@ -1,0 +1,9 @@
+{
+    "version": "0.1.0",
+    "description": "iconmapper (from tsnomura/iconmapper)",
+    "homepage": "https://github.com/tsnomura/iconmapper",
+    "license": "Unknown",
+    "url": "https://github.com/tsnomura/iconmapper/releases/download/v0.1.0/iconmapper-0.1.0-windows-x64.zip",
+    "hash": "f31c97433ea46a0934dd14f97697be8a832b970f9a6f4948085253b621fa0c0d",
+    "bin": "iconmapper.exe"
+}
