@@ -1,0 +1,6 @@
+{
+  "owner": "tsnomura",
+  "exclude": [
+    "scoop-bucket"
+  ]
+}
