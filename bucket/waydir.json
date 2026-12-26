@@ -5,5 +5,8 @@
     "license": "MIT",
     "url": "https://github.com/tsnomura/Waydir/releases/download/v0.23.0-tn.2/waydir-0.23.0-tn.2-windows.zip",
     "hash": "898ba913a53fe8040d0ede8a2842ace305d025e4263c8301d7029c532f73f7b2",
-    "bin": "waydir.exe"
+    "bin": "waydir.exe",
+    "shortcuts": [
+        ["waydir.exe", "Waydir"]
+    ]
 }
